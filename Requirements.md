@@ -3,9 +3,9 @@ Here are the requirements for SonarLint to work properly.
 * Eclipse Platform Requirement: the minimal version of the Eclipse platform that SonarLint supports. If you are not familiar with Eclipse versioning scheme, see [here](https://en.wikipedia.org/wiki/Eclipse_(software)#Releases).
 * JVM requirement: the minimal version of the JVM that is used to [run Eclipse](https://wiki.eclipse.org/Eclipse.ini#Specifying_the_JVM).
 * Node.js requirement: only for JavaScript analysis
-* SonarQube requirement: only if using connected mode
+* SonarQube minimal requirement: only if using connected mode. Usually means that the next LTS is also supported.
 
-| SonarLint Version | Eclipse Platform Requirement | JVM Requirement | Node.js Requirement | SonarQube requirement (if using connected mode) |
+| SonarLint Version | Eclipse Platform Requirement | JVM Requirement | Node.js Requirement | SonarQube Min Requirement (for connected mode) |
 | --- | --- | --- | --- | --- |
 | 6.x | 4.6+ (Neon+) | 1.8+ | | 7.9+ |
 | 7.x | 4.8+ (Photon+) | 11+ | | 7.9+ |
