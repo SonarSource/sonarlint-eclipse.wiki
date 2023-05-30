@@ -7,13 +7,13 @@ Nevertheless, it is possible for a project to display within the IDE vulnerabili
 
 # Prerequisites
 
-* You need to bind to SonarCloud or SonarQube Developer Edition (or higher) 8.6+
-* For this feature to be valuable, your project needs to be analyzed frequently (ideally by your CI server when pushing new code)
-* Only issues detected on the current branch will be displayed in the IDE
-* Only issues detected on open files will be displayed in the IDE
+* You must bind to SonarQube v8.9+ Developer Edition (or higher) server or SonarCloud instance.
+* For this feature to be valuable, your project needs to be analyzed frequently (ideally by your CI server when pushing new code).
+* Only issues detected on the main branch will be displayed in the IDE.
+* Only issues detected on open files will be displayed in the IDE.
 
 # How to display taint vulnerabilities in Eclipse
 
 1. [[Bind your project to SonarQube/SonarCloud|Connected Mode]]
-2. Open _Window_ > _Show View_ > _Other..._ > _SonarLint_ > _SonarLint Taint Vulnerabilities_
-3. The view should display the list of taint vulnerabilities that are present on open files.
+2. Open **Window** > **Show View** > **Other...** > **SonarLint** > **SonarLint Taint Vulnerabilities**
+3. The view should display the list of taint vulnerabilities that are present in open files.
