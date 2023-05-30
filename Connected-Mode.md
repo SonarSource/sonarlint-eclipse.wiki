@@ -1,5 +1,5 @@
 # Overview
-You can connect SonarLint to SonarQube >= 7.9 or SonarCloud to aim at having consistent issues reported on both sides. Setting up Connected Mode will permit the transmission of information SonarLint needs, such as URLs and user credentials, to communicate with SonarQube or SonarCloud.
+You can connect SonarLint to SonarQube 7.9+ or SonarCloud to aim at having consistent issues reported on both sides. Setting up Connected Mode will permit the transmission of information SonarLint needs, such as URLs and user credentials, to communicate with SonarQube or SonarCloud.
 
 Features when connected mode is used:
 * use the same analyzers than the server, assuming they are supported in SonarLint (except for JS/TS and HTML analyzers where SonarLint keep using its embedded version)
@@ -77,7 +77,7 @@ Right-clicking on a connection will open a tooltip to edit or delete the connect
 
 Right-clicking on a connection will reveal an option to select **Update All Project Bindings**.
 
-## Notifications while in Connected Mode
+# Notifications while in Connected Mode
 
 When you are using Connected Mode and connected to the server, you can be notified in your IDE with smart notifications as soon as something appears on the server that something failed, or when the Sonar Quality Profile is updated, for example. The notification will include a link to call back to SonarQube or SonarCloud where you can learn more about the issues that were introduced. Sonar Smart Notifications are available in all editions of SonarQube and SonarCloud.
 
