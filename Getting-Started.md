@@ -77,6 +77,28 @@ It’s possible to limit the analysis using this same navigation path (as above)
 
 **NOTE**: A custom change to the configuration such as initializing Connected Mode or when modifying your selected rule set, will trigger a new analysis because it could lead to different results. In addition, when binding a project to SonarQube or SonarCloud, a new analysis will be triggered for all open files. See the documentation on [Connected Mode](Connected-Mode) for more details.
 
+# Investigating issues
+
+The **SonarLint Rule Descriptions** view is usually your first step into identifying why you have
+an issue. Right-clicking on any issue in a SonarLint view, or exposing the tooltip and selecting
+**Open description of rule …** in the code editor will open the **SonarLint Rule Scriptions** view.
+
+The Rule Descriptions includes information about why this causes an issue and noncompliant /
+compliant code snippets are usually offered. More serious issues such as security hotspots and
+taint vulnerabilities often include information about why it’s an issue and what is the potential
+impact.
+
+[[images/views/Rule-Descriptions.png|alt=Rule-Descriptions]]
+
+SonarLint for Eclipse supports syntax highlighting; it’s availability is dependent on the Eclipse
+version and plugins you have installed (e.g. [JDT](https://www.eclipse.org/jdt/) is required for
+Java syntax highlighting). Currently Java and C / C++ are available.
+
+[[images/views/Rule-Descriptions-2.png|alt=Rule-Descriptions-2]]
+
+Syntax highlighting is not available for languages accessed with external plugins, but an extension
+point is provided to plugin developers.
+
 # Fixing Issues
 Depending on the nature of your issue, SonarLint for Eclipse offers different fixes. Issues are usually presented in multiple locations and you can typically hover and/or click or right-click over these markers to open a tooltip that reveals your options. Check the \[Investigating issues]() page for more details about how to identify issues in the IDE.
 
