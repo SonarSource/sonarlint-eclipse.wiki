@@ -10,7 +10,7 @@ Here are the requirements for SonarLint to work properly.
 | 6.x | 4.6+ (Neon+) | 1.8+ | | 7.9+ |
 | 7.x | 4.8+ (Photon+) | 11+ | | 7.9+ |
 | 7.4 | 4.8+ (Photon+) | 11+ | 12.22+ | 7.9+ |
-| 7.6 | 4.8+ (Photon+) | 11+ | 14.20+ (16+ or 18+ recommended) | 7.9+ |
+| 7.6+ | 4.8+ (Photon+) | 11+ | 14.20+ (16+ or 18+ recommended) | 7.9+ |
 
 # Other requirements
 
