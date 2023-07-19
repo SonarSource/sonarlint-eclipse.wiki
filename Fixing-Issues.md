@@ -1,0 +1,47 @@
+Depending on the nature of your issue, SonarLint for Eclipse offers different fixes. Issues are usually presented in multiple locations and you can typically hover and/or click or right-click over these markers to open a tooltip that reveals your options. Check the Investigating issues page for more details about how to identify issues in the IDE.
+
+
+## Preferences menu
+
+Navigate to **Window** > **Preferences** > **SonarLint** (or **Eclipse** > **Settings…** > **SonarLint** for Mac OS) for access to the **SonarLint Preferences** menu. Here you will find 4 menus to:
+
+
+
+* Pass additional properties to the SonarLint analyzers.
+* Add/remove files to be excluded from the analysis.
+* Agree/disagree to share anonymous telemetry statistics.
+* And specifically define your rules configuration (when running in stand-alone mode).
+
+
+### **Rule selection**
+
+Sonar Rules can individually be turned on or off while running SonarLint in standalone mode; there are two ways to do this:
+
+* Right-click on the issue and select the **Remove** rule quick fix in the tooltip.
+* Activate and deactivate rules one by one in the **SonarLint Preferences** > **SonarLint** > **Rules Configuration** menu. A full list of rules organized by language is available.
+
+When your project is bound to SonarQube or SonarCloud using Connected Mode, the rule set is managed on the server side as defined by the quality profile. See the [SonarQube](https://docs.sonarsource.com/sonarqube/latest/instance-administration/quality-profiles/) and [SonarCloud](https://docs.sonarcloud.io/standards/managing-quality-profiles/) documentation about quality profiles for more information.
+
+## Quick fixes
+
+Eclipse relies on the language support from the IDE to display quick fixes in different ways. Hovering over the issue in your code editor will reveal the SonarLint tooltip. Sonar Quick Fix options such as _Deactivate rule_ or _Insert placeholder comment_ will be shown when available. Depending on the language type and/or issue type, an action item such as _Show issue data flows_ or _Remove unused local variable_ will be offered. In addition, right-clicking an issue in the **SonarLint On-The-Fly** view will also reveal Quick Fix options.
+
+<img src='images/fixing-issues/quick-fix.png' alt='Quick Fix' width='600'/>
+
+You will always be offered the option in the tooltip and in all SonarLint view panels to open the issue’s rule in the **SonarLint Rule Description** view; the rule description explains why the issue is raised and details how to fix it. See Investigation issues for more details.
+
+Sometimes your issue is recognized by additional analyzers. When this occurs, a full list of _all_ quick fixes will appear in the tooltip; SonarLint’s Quick Fixes are distinguishable by the SonarLint icon preceding the text title. 
+
+## Fixing security hotspots and taint vulnerabilities
+
+The use of Connected Mode is required to identify both security hotspots and taint vulnerabilities. Security hotspots require that your project be bound to SonarQube; Taint vulnerabilities can be found with a Connected Mode binding to either SonarQube or SonarCloud.
+
+By default, a SonarLint hotspot badge and vulnerability padlock are displayed for _Security Hotspot_ and _Taint Vulnerability_ issues (respectively) in the Eclipse **Vertical ruler**. 
+
+If you don’t see the data flow displayed in the code editor for taint issues, make sure that _code minings_ are enabled in the **Preferences > Java > Editor** > **Code Minings** menu.
+
+Please have a look at the SonarLint documentation on Security hotspots and Taint vulnerabilities for more details about working with each issue type in SonarLint.
+
+## Deactivating issues
+
+Marking issues as _Safe_ or _Won’t fix_ can only be done in the SonarQube or SonarCloud which will be recognized locally when running in Connected Mode. To ignore a specific issue without deactivating the rule, submit your code to trigger a new analysis in SonarQube where you can mark it as Fixed or Safe on the server; then update your project binding to see the changes locally.
