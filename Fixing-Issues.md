@@ -42,6 +42,20 @@ If you don’t see the data flow displayed in the code editor for taint issues, 
 
 Please have a look at the SonarLint documentation on Security hotspots and Taint vulnerabilities for more details about working with each issue type in SonarLint.
 
-## Deactivating issues
+## Marking issues
 
-Marking issues as _Safe_ or _Won’t fix_ can only be done in the SonarQube or SonarCloud which will be recognized locally when running in Connected Mode. To ignore a specific issue without deactivating the rule, submit your code to trigger a new analysis in SonarQube where you can mark it as Fixed or Safe on the server; then update your project binding to see the changes locally.
+When using SonarLint in Connected Mode it’s possible to change the resolution of issues to reclassify them SonarQube or SonarCloud. The requirements include: 
+
+* Binding your project to a SonarQube instance or SonarCloud using Connected mode.
+* You are granted the Administer Issues permission level by a project administrator.
+* The issue already exists and is reported by SonarQube or SonarCloud.
+
+Issues found on the server will have an additional SonarQube or SonarCloud icon shown in the SonarLint view, **Description** tab.
+
+<img src='images/fixing-issues/marking-an-existing-issue.png' alt='Existing issue on server' width='600'/>
+
+To change the resolution of an existing issue from the IDE:
+
+* Right-click on an issue from one of the following SonarLint view windows: **On-The-Fly**, **Report**, or **Taint Vulnerabilities**. Then select Mark Issue  as…
+
+Once selected, you can define the issue’s resolution as **Won’t Fix** or **False Positive** and add a comment if needed. The issue status will immediately be reflected on the SonarQube or SonarCloud server.
