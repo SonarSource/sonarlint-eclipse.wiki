@@ -56,6 +56,6 @@ Issues found on the server will have an additional SonarQube or SonarCloud icon 
 
 To change the resolution of an existing issue from the IDE:
 
-* Right-click on an issue from one of the following SonarLint view windows: **On-The-Fly**, **Report**, or **Taint Vulnerabilities**. Then select Mark Issue  as…
+* Right-click on an issue from one of the following SonarLint view windows: **On-The-Fly**, **Report**, or **Taint Vulnerabilities**. Then select **Mark Issue as…**.
 
 Once selected, you can define the issue’s resolution as **Won’t Fix** or **False Positive** and add a comment if needed. The issue status will immediately be reflected on the SonarQube or SonarCloud server.
