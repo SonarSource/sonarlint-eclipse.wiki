@@ -111,7 +111,7 @@ Navigate to **Window** > **Preferences** > **SonarLint** (or **Eclipse** > **Set
 - Agree/disagree to share anonymous telemetry statistics.
 - And specifically define your rules configuration (when running in stand-alone mode).
 
-### H3 Rule selection
+### Rule selection
 
 Sonar Rules can individually be turned on or off while running SonarLint in standalone mode; there are two ways to do this:
 
