@@ -1,4 +1,15 @@
+> ## ⓘ **Information**
+>
+>>**The content on this page has moved**: [**https://docs.sonarsource.com/sonarlint/eclipse/team-features/connected-mode/**](https://docs.sonarsource.com/sonarlint/eclipse/team-features/connected-mode/)
+>
+>The SonarLint documentation has a new home! Please visit [https://docs.sonarsource.com/sonarlint/eclipse/](https://docs.sonarsource.com/sonarlint/eclipse/) to check out the new documentation website. We’ve improved the documentation as a whole, integrated the four SonarLint IDE extension docs together, and moved everything under the sonarsource.com domain to share a home with the SonarQube docs (SonarCloud to come in Q3 of 2023).
+>
+>*These GitHub wikis will no longer be updated after September 1st, 2023* but no worries, we’ll keep them around for a while for those running previous versions of SonarLint for Visual Studio.
+>
+>
+
 # Overview
+
 You can connect SonarLint to SonarQube 7.9+ or SonarCloud to aim at having consistent issues reported on both sides. Setting up Connected Mode will permit the transmission of information SonarLint needs, such as URLs and user credentials, to communicate with SonarQube or SonarCloud.
 
 Features when connected mode is used:
